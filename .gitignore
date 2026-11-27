@@ -1,0 +1,22 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Scraper output
+saved_ebay_pages/
+*.xlsx
+*.xls
+*.png
+*.jpg
+*.webp
+
+# Browser profiles
+chrome-profile/
+chrome_debug_profile/
+
+# Environment
+.env
+EOF
