@@ -7,10 +7,6 @@ venv/
 
 # Scraper output
 saved_ebay_pages/
-*.xlsx
-*.xls
-*.png
-*.jpg
 *.webp
 
 # Browser profiles
